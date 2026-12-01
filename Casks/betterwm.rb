@@ -1,6 +1,6 @@
 cask "betterwm" do
-  version "0.56.2"
-  sha256 "724c30da057115e906ae989e390aa299a9cb9cad7390b7313398fbc94c4f2168"
+  version "0.57.0"
+  sha256 "ec661d3e0340360d43756ae9d433962f2510f9ad23fb6ac575aad871bded1bee"
 
   url "https://github.com/nanot1m/better-win-manager/releases/download/v#{version}/BetterWM-#{version}.zip"
   name "BetterWM"
